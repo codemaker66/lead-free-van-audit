@@ -1,0 +1,106 @@
+Zip Heaters (Aust) Pty Ltd                  Warehouse On Hand                        15:03:08    16-APR-2026         Page      1
+ 
+303I Jack Gilford Van Stock
+ 
+ 
+ 
+Item Code        Description                          GTIN                      303I     TOTAL
+ 
+88995            Kit PCB - Classic Plus & Elite 88995                             2          2
+90124            Element Kit 3600w HB025        90124                             1          1
+90278            Battery Dual Kit Watersaver    90278                             1          1
+90281            Latching Valve Kit Watersaver  90281                             1          1
+90732            Tap Top Kit Hydroboil HBE6     90732                             1          1
+90790            12VDC Pump Only Kit            90790                             4          4
+91241            Filter Kit 5 Micron TA         91241                             2          2
+91292            Zip GlobalPlus 3mic Filter Kit 91292                             6          6
+91295            Kit CO2 - 2x1.2kg (2.2L) Gas   91295                             2          2
+91431            Kit Venturi HydroTap G4 G5     91431                             3          3
+91440            Kit Hot Sensor Probe (red)     91440                             3          3
+91441            Kit Outlet Pump Assy HTap G4   91441                             7          7
+91442            Kit Overload 105 deg C         91442                             2          2
+91468            Kit Valve Diverter HydroTap G4 91468                             3          3
+91470            Kit Cold Sensor Probe          91470                             1          1
+91472            Kit Hot External Level Sensor  91472                             2          2
+91482            Kit PLV HydroTap G4 G5         91482                             2          2
+91496            Kit Tap Top Assy HT G4 BC CH   91496                             1          1
+91497            Kit Tap Top Assy HT G4 BCS     91497                             1          1
+91546            Kit Mixer Tap Classic V CH     91546                             1          1
+92080            Billi 5 Micron Replacement     92080                             3          3
+92275            Solenoid Kit - Inlet - Quadra  92275                             1          1
+92319            Filter Cartridge - ZGP45S 3m   92319                             5          5
+92319-RP         Kit Replacement Filter         92319-RP                          1          1
+93118            Kit Elbow Stem 1/4 x 1/4 JG    93118                             1          1
+93179-R          Kit CO2 - 2.6kg Gas REFILL     93179-R                          19         19
+93207            Kit CO2 Check Valve            93207                             1          1
+93210            Kit Solenoid Assy 2 elbows     93210                             1          1
+93256            Kit CO2 Regulator - 2.6kg      93256                             2          2
+93290            Kit Sparkling Pump & Motor BCS 93290                             1          1
+93308            Kit CO2 Hose Bulkhead Fitting  93308                             2          2
+93432            Kit LCD Assy HydroTap G4       93432                             2          2
+93498            Kit PCB HydroTap Arc & Cube    93498                             1          1
+93701            0.2mic MicroPurity Filter 1S   93701                             2          2
+93702            0.2mic MicroPurity Filter 1.5S 93702                            42         42
+93703            3mic MicroPurity filter 1.5S   93703                             8          8
+93705            3mic MicroPurity Filter 2S     93705                            16         16
+93706            0.2mic (MP) Non-Carbon 1.5S    93706                             1          1
+93965            Kit CO2 Regulator - 1kg (2.2L) 93965                             2          2
+94457            Kit Cistern Lid EB & AB        94457                             1          1
+94471            Kit OWB Cistern Seals, Gaskets 94471                             1          1
+94537            Kit PCBA Celsius AIO Tap       94537                             1          1
+94671            Kit Flow Meter and Connector   94671                             1          1
+94691            Kit Hot Tank HydroTap G4       94691                             2          2
+94811            Kit Hot Tank Commercial HTap   94811                             3          3
+95245            Kit Manifold HydroTap G4 G5    95245                             1          1
+95252            Kit Outlet Pump Assy - G5 Hot  95252                             2          2
+95306            Kit Main PCB HydroTap G4 G5    95306                             2          2
+95309            Kit Outlet Pump Assy - G5 Cold 95309                             1          1
+95311            Kit Main PCB HydroTap G4 G5    95311                             4          4
+95316            Kit Tap Top BC, CP + EP CH     95316Z00                          2          2
+
+Zip Heaters (Aust) Pty Ltd                  Warehouse On Hand                        15:03:17    16-APR-2026         Page      2
+ 
+303I Jack Gilford Van Stock
+ 
+ 
+ 
+Item Code        Description                          GTIN                      303I     TOTAL
+ 
+95317            Kit Tap Top BCS, CP + EP CH    95317Z00                          2          2
+95333            Kit Element 1500W              95333                             1          1
+96460            Kit Control Keymat BCS CP+EP   96460                             2          2
+96906            Kit Safety Solenoid G5 Hm CAR  96906                             6          6
+96907            Kit Cold Solenoid HydroTap CAR 96907                             2          2
+96942            Kit Hot Solenoid HydroTap CAR  96942                             1          1
+99031            Power Pack Kit Watersaver      99031                             1          1
+99269            Safety Button HB6 5mm OD       99269                             1          1
+ 
+ 
+                                                 -----------------------------------------------------------------------------------
+                                                 REPORT TOTAL                   194        194
+                                                 ===================================================================================
+
+Zip Heaters (Aust) Pty Ltd                  Warehouse On Hand                        15:03:20    16-APR-2026         Page      3
+ 
+Options selected :  Item Sequence
+                    Item code   :                  to ~~~~~~~~~~~~~~~~
+                    Item group  :      to ~~~~
+                    Warehouse   : 303I to 303I
+                    Warehouse Grp :      to   ~~~~
+                    Full item description : N
+                    Item Types S........
+                    Include factory warehouse: N
+                    Print costs : N
+                    Print Zero Qty On Hand items: N
+                    Print GTIN's
+                    Don't Print Unit Of Measure
+                    Print decimal values ? : N
+ 
+ 
+                     Files Extracted :  stock-master
+                                        stock-warehouse-detail
+                                        system-table
+ 
+                     User    : marcuso  Report : 788150.xml
+                     Program : stk/m42onhand
+                     Elapsed : 00:00:12
